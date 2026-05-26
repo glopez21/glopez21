@@ -72,7 +72,7 @@
 
   | Project | Description | Status |
 |---------|-------------|--------|
-| [Cyber News Analytics](https://github.com/glopez21/cyber-news-analytics) | AI-powered cybersecurity news aggregation pipeline | 🟢 Active |
+| [ThreatWireNews](https://github.com/glopez21/ThreatWireNews) | AI-powered cybersecurity news aggregation pipeline | 🟢 Active |
 | [Threat Pulse](https://github.com/glopez21/threat-pulse) | Full-stack threat intelligence dashboard | 🟡 In Progress |
 | [adminflow](https://github.com/glopez21/adminflow) | A comprehensive Python-based automation platform for Microsoft Active Directory management | 🟢 Active |
 
