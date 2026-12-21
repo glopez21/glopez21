@@ -19,12 +19,10 @@
 
 <h1 align="center">🏆 Certifications </h1>
 
-<p align="center">
-
-[![CompTIA Security+](https://img.shields.io/badge/CompTIA_Security+-FF0000?style=flat&logo=comptia&logoColor=white)](https://www.comptia.org/certifications/security)<br>
+<div align="center">
+<a href="https://www.comptia.org/certifications/security"><img src="https://img.shields.io/badge/CompTIA_Security+-FF0000?style=flat&logo=comptia&logoColor=white" alt="CompTIA Security+"></a><br>
 <a href="https://www.giac.org/certifications/global-information-security-certification"><img src="assets/images/GFACT-BADGE.webp" alt="GIAC GFACT" width="64" height="64"></a> <a href="https://www.giac.org/certifications/security-essentials"><img src="assets/images/GSEC-BADGE.png" alt="GIAC GSEC" width="64" height="64"></a>
-
-</p>
+</div>
 
 <!-- <h1 align="center">🛠️ Security & Tools </h1> -->
 
