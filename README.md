@@ -67,11 +67,13 @@
 <h2 align="center">Currently Working On: </h2>
 <div align="center">
 
-  | Project | Description | Status |
+| Project | Description | Status |
 |---------|-------------|--------|
 | [ThreatWireNews](https://github.com/glopez21/ThreatWireNews) | AI-powered cybersecurity news aggregation pipeline | 🟢 Active |
 | [Threat Pulse](https://github.com/glopez21/threat-pulse) | Full-stack threat intelligence dashboard | 🟡 In Progress |
-| [adminflow](https://github.com/glopez21/adminflow) | A comprehensive Python-based automation platform for Microsoft Active Directory management | 🟢 Active |
+| [LogSentry](https://github.com/glopez21/logsentry) | A security log parsing toolkit designed to analyze and streamline incident response workflows  | 🟢 Active |
+| [AlertFlow](https://github.com/glopez21/alertflow) | A Security Operation pipeline management | 🟢 Active |
+| [AdminFlow](https://github.com/glopez21/adminflow) | A comprehensive Python-based automation platform for Microsoft Active Directory management | 🟢 Active |
 
 </div>
 
